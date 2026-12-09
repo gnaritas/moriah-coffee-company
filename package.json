@@ -1,0 +1,12 @@
+{
+  "name": "moriah-coffee-company-site",
+  "version": "1.0.0",
+  "description": "Moriah Coffee Company — Fairfield IL (t_83abb970) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

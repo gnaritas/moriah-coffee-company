@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moriah-coffee-company-production.up.railway.app/sitemap.xml
