@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moriah-coffee-company-production.up.railway.app/sitemap.xml
+Sitemap: https://moriah-coffee-company-demo.up.railway.app/sitemap.xml
